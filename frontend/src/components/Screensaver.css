@@ -1,0 +1,253 @@
+.screensaver {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, #4CAF50 0%, #45a049 25%, #3d8b40 50%, #4CAF50 75%, #66bb6a 100%);
+  background-size: 400% 400%;
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  animation: gradientShift 15s ease infinite, fadeIn 0.5s ease;
+}
+
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.screensaver-content {
+  text-align: center;
+  color: white;
+  animation: float 3s ease-in-out infinite;
+  width: 100%;
+  max-width: 600px;
+  padding: 20px;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+.screensaver-logo h1 {
+  font-size: 64px;
+  font-weight: 700;
+  margin: 0 0 20px 0;
+  text-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  letter-spacing: -1px;
+}
+
+.screensaver-logo p {
+  font-size: 20px;
+  margin: 0;
+  opacity: 0.9;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  font-weight: 400;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 0.9;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}
+
+@media (max-width: 768px) {
+  .screensaver-logo h1 {
+    font-size: 48px;
+  }
+
+  .screensaver-logo p {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .screensaver-logo h1 {
+    font-size: 36px;
+  }
+
+  .screensaver-logo p {
+    font-size: 14px;
+  }
+}
+
+/* Ad Styles */
+.screensaver-ad {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 24px;
+  padding: 40px 30px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  position: relative;
+  animation: slideUp 0.6s ease-out;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.ad-badge {
+  position: absolute;
+  top: -12px;
+  right: 30px;
+  background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%);
+  color: white;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 12px rgba(255, 107, 107, 0.4);
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.ad-image-container {
+  width: 100%;
+  margin: 20px 0 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.ad-image {
+  max-width: 100%;
+  max-height: 300px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  animation: float 3s ease-in-out infinite;
+}
+
+.ad-info {
+  margin-top: 20px;
+}
+
+.ad-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0 0 12px 0;
+  letter-spacing: -0.5px;
+}
+
+.ad-price {
+  font-size: 36px;
+  font-weight: 700;
+  color: #4CAF50;
+  margin: 0 0 12px 0;
+  text-shadow: none;
+}
+
+.ad-tagline {
+  font-size: 16px;
+  color: #666;
+  margin: 0 0 24px 0;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+.screensaver-hint {
+  font-size: 14px;
+  color: #999;
+  margin: 20px 0 0 0;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+@media (max-width: 768px) {
+  .screensaver-ad {
+    padding: 30px 20px;
+    max-width: 90%;
+  }
+
+  .ad-title {
+    font-size: 24px;
+  }
+
+  .ad-price {
+    font-size: 28px;
+  }
+
+  .ad-tagline {
+    font-size: 14px;
+  }
+
+  .ad-image {
+    max-height: 200px;
+  }
+}
+
+@media (max-width: 480px) {
+  .screensaver-ad {
+    padding: 24px 16px;
+    border-radius: 20px;
+  }
+
+  .ad-badge {
+    right: 20px;
+    font-size: 10px;
+    padding: 5px 12px;
+  }
+
+  .ad-title {
+    font-size: 20px;
+  }
+
+  .ad-price {
+    font-size: 24px;
+  }
+
+  .ad-tagline {
+    font-size: 12px;
+  }
+
+  .ad-image {
+    max-height: 150px;
+  }
+
+  .screensaver-hint {
+    font-size: 12px;
+  }
+}
+
